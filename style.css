@@ -1,13 +1,20 @@
 :root {
     /* Color Palette */
-    --primary-bg: #FFF9F0;      /* Creamy White */
-    --card-bg: #FFFFFF;         /* White */
-    --text-primary: #4E342E;    /* Dark Brown */
-    --text-secondary: #795548;  /* Lighter Brown */
-    --accent-pink: #FFB7B2;     /* Soft Pink */
-    --accent-dark-pink: #FF8A80; /* CTA Button */
-    --accent-highlight: #FFCCBC; /* Peach Highlight */
-    
+    --primary-bg: #FFF9F0;
+    /* Creamy White */
+    --card-bg: #FFFFFF;
+    /* White */
+    --text-primary: #4E342E;
+    /* Dark Brown */
+    --text-secondary: #795548;
+    /* Lighter Brown */
+    --accent-pink: #FFB7B2;
+    /* Soft Pink */
+    --accent-dark-pink: #FF8A80;
+    /* CTA Button */
+    --accent-highlight: #FFCCBC;
+    /* Peach Highlight */
+
     /* Spacing & Layout */
     --container-width: 1200px;
     --border-radius: 20px;
@@ -33,7 +40,12 @@ body {
     overflow-x: hidden;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: 'Poppins', sans-serif;
     color: var(--text-primary);
     font-weight: 700;
@@ -74,7 +86,9 @@ ul {
 }
 
 /* Buttons */
-.btn-primary, .btn-secondary, .btn-primary-small {
+.btn-primary,
+.btn-secondary,
+.btn-primary-small {
     display: inline-block;
     padding: 12px 24px;
     border-radius: 50px;
@@ -132,8 +146,12 @@ ul {
 }
 
 .navbar.scrolled {
-    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
     padding: 15px 0;
+}
+
+.navbar.scrolled .logo img {
+    height: 50px;
 }
 
 .nav-container {
@@ -143,10 +161,18 @@ ul {
 }
 
 .logo {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: var(--accent-dark-pink);
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    transition: var(--transition);
+}
+
+.logo img:hover {
+    transform: scale(1.05);
 }
 
 .nav-links {
@@ -247,7 +273,8 @@ ul {
 }
 
 .bg-soft {
-    background-color: #FFF0E8; /* Very light subtle peach */
+    background-color: #FFF0E8;
+    /* Very light subtle peach */
 }
 
 /* Product Cards */
@@ -404,7 +431,7 @@ footer {
 
 .copyright {
     margin-top: 30px;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
     padding-top: 20px;
     font-size: 0.9rem;
     color: #A1887F;
@@ -429,7 +456,7 @@ footer {
         gap: 15px;
         align-items: center;
     }
-    
+
     .btn-secondary {
         margin-left: 0;
     }
@@ -442,7 +469,8 @@ footer {
 
 @media (max-width: 768px) {
     .nav-links {
-        display: none; /* Hide for now, can implement mobile menu with JS */
+        display: none;
+        /* Hide for now, can implement mobile menu with JS */
         flex-direction: column;
         position: absolute;
         top: 80px;
@@ -450,7 +478,7 @@ footer {
         width: 100%;
         background-color: white;
         padding: 20px;
-        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
         text-align: center;
     }
 
@@ -474,9 +502,17 @@ footer {
         transition: var(--transition);
     }
 
-    .hamburger span:nth-child(1) { top: 0; }
-    .hamburger span:nth-child(2) { top: 9px; }
-    .hamburger span:nth-child(3) { top: 18px; }
+    .hamburger span:nth-child(1) {
+        top: 0;
+    }
+
+    .hamburger span:nth-child(2) {
+        top: 9px;
+    }
+
+    .hamburger span:nth-child(3) {
+        top: 18px;
+    }
 
     .btn-primary-small {
         display: none;
